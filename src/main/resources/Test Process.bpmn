@@ -7,6 +7,14 @@
     <bpmn:task id="Activity_165u3jf" name="Do A">
       <bpmn:incoming>Flow_1po0cof</bpmn:incoming>
       <bpmn:outgoing>Flow_0uow0nb</bpmn:outgoing>
+      <bpmn:property id="Property_1ab0gzf" name="__targetRef_placeholder" />
+      <bpmn:dataInputAssociation id="DataInputAssociation_0jb1804">
+        <bpmn:sourceRef>DataObjectReference_1ieqjh5</bpmn:sourceRef>
+        <bpmn:targetRef>Property_1ab0gzf</bpmn:targetRef>
+      </bpmn:dataInputAssociation>
+      <bpmn:dataOutputAssociation id="DataOutputAssociation_0l5mkpw">
+        <bpmn:targetRef>DataObjectReference_0g7mc8g</bpmn:targetRef>
+      </bpmn:dataOutputAssociation>
     </bpmn:task>
     <bpmn:sequenceFlow id="Flow_1po0cof" sourceRef="StartEvent_1" targetRef="Activity_165u3jf" />
     <bpmn:task id="Activity_0tsrv16" name="Do B">
@@ -18,6 +26,10 @@
       <bpmn:incoming>Flow_1ls3yii</bpmn:incoming>
     </bpmn:endEvent>
     <bpmn:sequenceFlow id="Flow_1ls3yii" sourceRef="Activity_0tsrv16" targetRef="Event_04i6jce" />
+    <bpmn:dataObjectReference id="DataObjectReference_1ieqjh5" name="Draft" dataObjectRef="DataObject_194a79a" />
+    <bpmn:dataObject id="DataObject_194a79a" />
+    <bpmn:dataObjectReference id="DataObjectReference_0g7mc8g" name="Final" dataObjectRef="DataObject_14gnqfj" />
+    <bpmn:dataObject id="DataObject_14gnqfj" />
   </bpmn:process>
   <bpmndi:BPMNDiagram id="BPMNDiagram_1">
     <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_0e1xtl5">
@@ -35,6 +47,18 @@
       <bpmndi:BPMNShape id="Event_04i6jce_di" bpmnElement="Event_04i6jce">
         <dc:Bounds x="-98" y="-78" width="36" height="36" />
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DataObjectReference_0g7mc8g_di" bpmnElement="DataObjectReference_0g7mc8g">
+        <dc:Bounds x="-308" y="35" width="36" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="-302" y="92" width="24" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DataObjectReference_1ieqjh5_di" bpmnElement="DataObjectReference_1ieqjh5">
+        <dc:Bounds x="-498" y="35" width="36" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="-492" y="92" width="24" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
       <bpmndi:BPMNEdge id="Flow_1po0cof_di" bpmnElement="Flow_1po0cof">
         <di:waypoint x="-472" y="-60" />
         <di:waypoint x="-420" y="-60" />
@@ -46,6 +70,14 @@
       <bpmndi:BPMNEdge id="Flow_1ls3yii_di" bpmnElement="Flow_1ls3yii">
         <di:waypoint x="-160" y="-60" />
         <di:waypoint x="-98" y="-60" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataInputAssociation_0jb1804_di" bpmnElement="DataInputAssociation_0jb1804">
+        <di:waypoint x="-462" y="40" />
+        <di:waypoint x="-407" y="-20" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataOutputAssociation_0l5mkpw_di" bpmnElement="DataOutputAssociation_0l5mkpw">
+        <di:waypoint x="-344" y="-20" />
+        <di:waypoint x="-308" y="35" />
       </bpmndi:BPMNEdge>
     </bpmndi:BPMNPlane>
   </bpmndi:BPMNDiagram>
