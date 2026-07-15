@@ -4,7 +4,7 @@
     <bpmn:startEvent id="StartEvent_1">
       <bpmn:outgoing>Flow_1po0cof</bpmn:outgoing>
     </bpmn:startEvent>
-    <bpmn:task id="Activity_165u3jf" name="Do A">
+    <bpmn:task id="Activity_165u3jf" name="Do A Now">
       <bpmn:incoming>Flow_1po0cof</bpmn:incoming>
       <bpmn:outgoing>Flow_0uow0nb</bpmn:outgoing>
       <bpmn:property id="Property_1ab0gzf" name="__targetRef_placeholder" />
@@ -47,18 +47,26 @@
       <bpmndi:BPMNShape id="Event_04i6jce_di" bpmnElement="Event_04i6jce">
         <dc:Bounds x="-98" y="-78" width="36" height="36" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="DataObjectReference_0g7mc8g_di" bpmnElement="DataObjectReference_0g7mc8g">
-        <dc:Bounds x="-308" y="35" width="36" height="50" />
-        <bpmndi:BPMNLabel>
-          <dc:Bounds x="-302" y="92" width="24" height="14" />
-        </bpmndi:BPMNLabel>
-      </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="DataObjectReference_1ieqjh5_di" bpmnElement="DataObjectReference_1ieqjh5">
         <dc:Bounds x="-498" y="35" width="36" height="50" />
         <bpmndi:BPMNLabel>
           <dc:Bounds x="-492" y="92" width="24" height="14" />
         </bpmndi:BPMNLabel>
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="DataObjectReference_0g7mc8g_di" bpmnElement="DataObjectReference_0g7mc8g">
+        <dc:Bounds x="-308" y="35" width="36" height="50" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="-302" y="92" width="24" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="DataInputAssociation_0jb1804_di" bpmnElement="DataInputAssociation_0jb1804">
+        <di:waypoint x="-462" y="40" />
+        <di:waypoint x="-407" y="-20" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="DataOutputAssociation_0l5mkpw_di" bpmnElement="DataOutputAssociation_0l5mkpw">
+        <di:waypoint x="-344" y="-20" />
+        <di:waypoint x="-308" y="35" />
+      </bpmndi:BPMNEdge>
       <bpmndi:BPMNEdge id="Flow_1po0cof_di" bpmnElement="Flow_1po0cof">
         <di:waypoint x="-472" y="-60" />
         <di:waypoint x="-420" y="-60" />
@@ -70,14 +78,6 @@
       <bpmndi:BPMNEdge id="Flow_1ls3yii_di" bpmnElement="Flow_1ls3yii">
         <di:waypoint x="-160" y="-60" />
         <di:waypoint x="-98" y="-60" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="DataInputAssociation_0jb1804_di" bpmnElement="DataInputAssociation_0jb1804">
-        <di:waypoint x="-462" y="40" />
-        <di:waypoint x="-407" y="-20" />
-      </bpmndi:BPMNEdge>
-      <bpmndi:BPMNEdge id="DataOutputAssociation_0l5mkpw_di" bpmnElement="DataOutputAssociation_0l5mkpw">
-        <di:waypoint x="-344" y="-20" />
-        <di:waypoint x="-308" y="35" />
       </bpmndi:BPMNEdge>
     </bpmndi:BPMNPlane>
   </bpmndi:BPMNDiagram>
